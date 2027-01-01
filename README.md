@@ -95,8 +95,8 @@ quizmania/
 ### Installation
 
 ```bash
-git clone <repo>
-cd quizmania
+git clone https://github.com/atreyakamat/quizmania_rac.git
+cd quizmania_rac
 npm install
 ```
 
